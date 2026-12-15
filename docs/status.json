@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-15T16:17:27.105Z",
-  "pushError": "Your phone's alert registration expired. Open the app and tap Enable alerts again.",
+  "updatedAt": "2026-12-15T17:52:20.885Z",
+  "pushError": null,
   "tickers": {
     "AMD": {
-      "price": 412.7,
+      "price": 417.345,
       "currency": "USD",
-      "prevClose": 408.5,
-      "changePct": 1.03,
+      "prevClose": 418.96,
+      "changePct": -0.39,
       "market": "US",
-      "source": "CNBC",
-      "quoteTime": null,
-      "checkedAt": "2026-12-15T16:17:27.105Z",
+      "source": "Yahoo Finance",
+      "quoteTime": "2026-12-15T17:52:28.000Z",
+      "checkedAt": "2026-12-15T17:52:20.885Z",
       "error": null,
       "history": [
         {
@@ -152,18 +152,22 @@
         {
           "t": "2026-12-15T16:17:27.105Z",
           "p": 412.7
+        },
+        {
+          "t": "2026-12-15T17:52:20.885Z",
+          "p": 417.345
         }
       ]
     },
     "VOO": {
-      "price": 639,
+      "price": 636.39,
       "currency": "USD",
       "prevClose": 641.02,
-      "changePct": -0.32,
+      "changePct": -0.72,
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-15T16:17:27.105Z",
+      "checkedAt": "2026-12-15T17:52:20.885Z",
       "error": null,
       "history": [
         {
@@ -301,9 +305,13 @@
         {
           "t": "2026-12-15T16:17:27.105Z",
           "p": 639
+        },
+        {
+          "t": "2026-12-15T17:52:20.885Z",
+          "p": 636.39
         }
       ]
     }
   },
-  "state": "kI74VS9wr+hdPO3AA+FSaPPJZQ/vqmW4fcBTTTsYVnGz/XQYUwOx14QjJogRTs35C0YA78EoqRdkufxYCzOK5qbT1Qns2ID2ABGZTWNWDRACBoWjRSmG3NEcF3Zx/A+Hk+gkParb+l0RmyBNCl6uaLam0L83wU/FT5+Qy+7yX713lZTuFaZV5oF/nXasslfnt6tvypxCO+JuMyo4FO/wLpNBOKD8++c="
+  "state": "Nr9WGryyITSnuYbqpNZD6GQadjab4xz3FruBtan6DvXIoWzOs/Ef9cSuFkkOJ+bhvEP866/YSBQbEPSvNcY6kq401F1U4zZNpu0+Sh1Q8pCOaWZaWAiAqRzK65ZGe6AVrouBEVqQi4ae5lQG83xC1bsT5xr4M487/M53xlTtodx9aSC60jBsyTx4n3T6NtCcYsT2HiaYSumQ5WSsCQkP8ku9tRQZL6Y="
 }
