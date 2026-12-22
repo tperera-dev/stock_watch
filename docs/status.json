@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T17:55:56.769Z",
-  "pushError": null,
+  "updatedAt": "2026-12-22T19:43:38.567Z",
+  "pushError": "Your phone's alert registration expired. Open the app and tap Enable alerts again.",
   "tickers": {
     "AMD": {
-      "price": 509.73,
+      "price": 473.09,
       "currency": "USD",
-      "prevClose": 507.18,
-      "changePct": 0.5,
+      "prevClose": 504.94,
+      "changePct": -6.31,
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-18T17:55:56.769Z",
+      "checkedAt": "2026-12-22T19:43:38.567Z",
       "error": null,
       "history": [
         {
@@ -164,18 +164,22 @@
         {
           "t": "2026-12-18T17:55:56.769Z",
           "p": 509.73
+        },
+        {
+          "t": "2026-12-22T19:43:38.567Z",
+          "p": 473.09
         }
       ]
     },
     "VOO": {
-      "price": 668.9,
+      "price": 669,
       "currency": "USD",
-      "prevClose": 660.95,
-      "changePct": 1.2,
+      "prevClose": 672.5,
+      "changePct": -0.52,
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-18T17:55:56.769Z",
+      "checkedAt": "2026-12-22T19:43:38.567Z",
       "error": null,
       "history": [
         {
@@ -325,9 +329,13 @@
         {
           "t": "2026-12-18T17:55:56.769Z",
           "p": 668.9
+        },
+        {
+          "t": "2026-12-22T19:43:38.567Z",
+          "p": 669
         }
       ]
     }
   },
-  "state": "QjPhjSzM9HFNx3hKdInzdBuHC/k3SX0QmMjzX0AvBMI+dLfrNBy1EzBmo2loKMfVo+aTtmfNGsufpNoWIYlePVJ/+Z9heQ/UpCjyFOzNT0KglAZHyN1qcC0riR777ej4ia65XqT5y3lwuCwWDyHk+mEWpuWzvIES5Oz214IuCabdbliI8NK8OOAuHOBUVh5yle6DIH4jvUyxbXff+OPE+PuhHklv4M0nAQ=="
+  "state": "uokhHL37i5RJ/g129g0nnH36vx6rn061wundBpIw/AwPNea3MoZyL1MMDxumlJLCfJyJvmqXINNltvUNMEsD1e8NuKpl9+ghqzN6Jqfo0PRMrvN6Oa8rGjzY/g1SwoeooH9FYK28o/vV4LEj6bU7jNbUiMXq0enX/LeTS+1EoPNRt5Dj4bCQToBT4Ve1xJWYZM6lXA7I3H+FPv+zZ2Z+bTl/2OXnHFar"
 }
