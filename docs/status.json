@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:18:15.305Z",
+  "updatedAt": "2026-12-25T19:06:36.652Z",
   "pushError": null,
   "tickers": {
     "AMD": {
@@ -10,7 +10,7 @@
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-24T19:18:15.305Z",
+      "checkedAt": "2026-12-25T19:06:36.652Z",
       "error": null,
       "history": [
         {
@@ -176,6 +176,10 @@
         {
           "t": "2026-12-24T19:18:15.305Z",
           "p": 481.1
+        },
+        {
+          "t": "2026-12-25T19:06:36.652Z",
+          "p": 481.1
         }
       ]
     },
@@ -187,7 +191,7 @@
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-24T19:18:15.305Z",
+      "checkedAt": "2026-12-25T19:06:36.652Z",
       "error": null,
       "history": [
         {
@@ -349,9 +353,13 @@
         {
           "t": "2026-12-24T19:18:15.305Z",
           "p": 680.68
+        },
+        {
+          "t": "2026-12-25T19:06:36.652Z",
+          "p": 680.68
         }
       ]
     }
   },
-  "state": "J1bxAsd7dHXat5jbFTYa1T/VKXXEp0Qer5V/1WGXeAJbvM4M6zJvwjO5UUe2RRbe1pDfFoOt0TPuaSBfKlk8vgYCAyz0HGefjrHeq7Mb4HN7huB/lx4XIfblhIC2dcNQ4vpCxBCtQFZmf032tA9SlcdnV21MeLU8woiRDlRThI7curkqiRKmnjFBn6dtmYhdFd1kI2peYRNsmi9NP6glgGnmlgPYYCw/"
+  "state": "pAAKB8lSk0/2npcrX8zbHr5c4lwcBS89VSwaD08AquBgOHEpXr3gthnCtnbAtsH6tTuQRupssCe6siF42QqSYHWTIEwHiTVPX+eSv2iiDlzW3QOke3t47zmeCtRIrpm/1xWm1HtIPy4plgr5f5ucazxwjKxDh4dB1iSO+5ZferzvZ66qjtiO1gz3w6gqS6CMUvnEP84KqXrIWGzUwtNOPFVBRrnunsWS"
 }
