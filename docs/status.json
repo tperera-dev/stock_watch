@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T20:31:51.110Z",
+  "updatedAt": "2026-12-30T19:58:09.845Z",
   "pushError": null,
   "tickers": {
     "AMD": {
-      "price": 478.08,
+      "price": 472.43,
       "currency": "USD",
-      "prevClose": 484.13,
-      "changePct": -1.25,
+      "prevClose": 476.95,
+      "changePct": -0.95,
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-29T20:31:51.110Z",
+      "checkedAt": "2026-12-30T19:58:09.845Z",
       "error": null,
       "history": [
         {
@@ -184,18 +184,22 @@
         {
           "t": "2026-12-29T20:31:51.110Z",
           "p": 478.08
+        },
+        {
+          "t": "2026-12-30T19:58:09.845Z",
+          "p": 472.43
         }
       ]
     },
     "VOO": {
-      "price": 677.13,
+      "price": 669.66,
       "currency": "USD",
-      "prevClose": 679.22,
-      "changePct": -0.31,
+      "prevClose": 676.87,
+      "changePct": -1.07,
       "market": "US",
       "source": "CNBC",
       "quoteTime": null,
-      "checkedAt": "2026-12-29T20:31:51.110Z",
+      "checkedAt": "2026-12-30T19:58:09.845Z",
       "error": null,
       "history": [
         {
@@ -365,9 +369,13 @@
         {
           "t": "2026-12-29T20:31:51.110Z",
           "p": 677.13
+        },
+        {
+          "t": "2026-12-30T19:58:09.845Z",
+          "p": 669.66
         }
       ]
     }
   },
-  "state": "Ho6hrkBc9dvAK82uXNiyCscjM7/dfTkRlQfieFvz6QojwGPlB4ow/LZj1laiMQVXqj0fNCAOTGCHOUT5xBZLT2yp3u4t1oGmJzGi2HobQnEFDIUXl7ECQPCaEuKba0K2UkrsPEc70OHCzAnoW8OJL7zgcqgaI4gafKVls3HvlgHWnDYurojjsNjgrBuUKUx7BCZlCle5zOw2+d40J4Ha0goMhVrflX4W"
+  "state": "BXtHiHIzVW6aYgkE/ymu42EQvffFmS4Svi/lbVD2RkAuChGQS/juyF1OcWpCuBqn0ePO12SSCxu0Ab58BCJH/3C7KFAYKLC2fQLudHUFUoucP9WZxNAq1v1IeenmWKDxU/tVyLpqstLS3TiXpq6aZ0te5qaQ6qKa8ju+8Wgp6oRRRDOJiZKS16siWq9OPFe+ULkIS2pbcJfMuIx9MXylCxYV73HpviLR"
 }
